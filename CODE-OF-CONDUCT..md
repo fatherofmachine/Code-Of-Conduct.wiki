@@ -1,5 +1,10 @@
 ## Welcome to the Discord Person Of Interest server _**!!**_
 
+### **( NOTE:** after you've read the rules, please head to the "introduction" channel **&** introduce yourself _**!!**_  Just your name **(** or alias **)** , your tumblr url **( ONLY** if you're comfortable doing so **)** ,  your age, **&** the character **(** s **)** you play **/** want to play. **)**
+
+***
+
+
 I will be The Host of this chat, you can call me Fóa **(** just Foa is fine **)**.
 This chat is for Roleplayers within the Person Of Interest fandom, most of us from tumblr. Each category **&** sub-category has a description for their intended purposes. Currently, there are **THREE** moderators: **ADMIN ( me ), ANALOG INTERFACE ( Liz ) & PRIMARY ASSET ( Jason )**. We're all working together **&** none of us have never made an organized, rp-fandom-wide group on discord before so, any suggestions are _always_ welcome. 
 
